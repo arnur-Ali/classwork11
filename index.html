@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body class="px-10 py-5">
+        <header class="flex flex-row justify-between items-center mb-5">
+            <h1 class="font-bold text-2xl font-serif">Skills Tracker</h1>
+            <h1>zhansayatazhibayeva@gmail.com</h1>
+            <button class="px-3 py-2 border rounded-md">Log Out</button>
+        </header>
+        <hr>
+        <div class="mid1 flex flex-col mt-14 mb-14">
+            <p class="text-md text-zinc-400 font-serif">Dashboard</p>
+            <h1 class="text-4xl font-serif font-bold">Skill Learning Tracker</h1>
+            <h3 class="text-md text-zinc-400 font-serif">Track your skills, practise sessions, and consistency</h3>
+            <div class="row flex flex-row gap-7 mt-5 mb-20">
+                <div class="box w-72 border rounded-md px-5 py-3">
+                    <h2 class="text-md text-zinc-400 font-serif">Total Skills</h2>
+                    <h1 class="text-4xl font-serif font-bold">6</h1>
+                </div>
+                <div class="box w-72 border rounded-md px-5 py-3">
+                    <h2 class="text-md text-zinc-400 font-serif">Practise Sessions</h2>
+                    <h1 class="text-4xl font-serif font-bold">24</h1>
+                </div>
+                <div class="box w-72 border rounded-md px-5 py-3">
+                    <h2 class="text-md text-zinc-400 font-serif">Current Steak</h2>
+                    <h1 class="text-4xl font-serif font-bold">7 days</h1>
+                </div>
+                <div class="box w-72 border rounded-md px-5 py-3">
+                    <h2 class="text-md text-zinc-400 font-serif">Hours Practiced</h2>
+                    <h1 class="text-4xl font-serif font-bold">18h</h1>
+                </div>
+            </div>
+            <h1 class="text-4xl font-serif font-bold">Your Skills</h1>
+            <div class="row flex flex-row gap-7 mt-5">
+                <div class="box w-96 border rounded-md px-5 py-3">
+                    <h1 class="text-2xl font-serif font-bold">English</h1>
+                    <h2 class="text-md text-zinc-400 font-serif">Intermediete</h2>
+                    <div class="w-72 h-3 rounded-full bg-zinc-300">
+                        <div class="w-52 h-3 rounded-full bg-black flex items-end"></div>
+                    </div>
+                </div>
+                <div class="box w-96 border rounded-md px-5 py-3">
+                    <h1 class="text-2xl font-serif font-bold">React</h1>
+                    <h2 class="text-md text-zinc-400 font-serif">Beginner</h2>
+                    <div class="w-72 h-3 rounded-full bg-zinc-300">
+                        <div class="w-32 h-3 rounded-full bg-black flex items-end"></div>
+                    </div>
+                </div>
+                <div class="box w-96 border rounded-md px-5 py-3">
+                    <h1 class="text-2xl font-serif font-bold">UI Design</h1>
+                    <h2 class="text-md text-zinc-400 font-serif">Beginner</h2>
+                    <div class="w-72 h-3 rounded-full bg-zinc-300">
+                        <div class="w-24 h-3 rounded-full bg-black flex items-end"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="bottom">
+            <h1 id="h1"><b>Recent Sessions</b></h1>
+            <div id="box1">
+                <div id="col">
+                    <h2 id="h2">Speaking practise</h2>
+                    <p id="p1">English</p>
+                </div>
+                <p id="p2">Today</p>
+            </div>
+            <div id="box2">
+                <div id="col">
+                    <h2 id="h22">Build Dashboard Layout</h2>
+                    <p id="p3">React</p>
+                </div>
+                <p id="p4">Yesterday</p>
+            </div>
+            <div id="box3">
+                <div id="col">
+                    <h2 id="h23">Studied hierarchy</h2>
+                    <p id="p5">UI design</p>
+                </div>
+                <p id="p6">2 days ago</p>
+            </div>
+        </div>
+</body>
+<script>
+    const bottom = document.getElementById("bottom")
+    const h1 = document.getElementById("h1")
+    const p1 = document.getElementById("p1")
+    const p2 = document.getElementById("p2")
+    const p3 = document.getElementById("p3")
+    const p4 = document.getElementById("p4")
+    const p5 = document.getElementById("p5")
+    const p6 = document.getElementById("p6")
+    const h2 = document.getElementById("h2")
+    const h22 = document.getElementById("h22")
+    const h23 = document.getElementById("h23")
+    const box1 = document.getElementById("box1")
+    const box2 = document.getElementById("box2")
+    const box3 = document.getElementById("box3")
+    
+    bottom.style.display = "flex"
+    bottom.style.flexDirection = "column"
+
+    h1.style.fontSize = "2rem"
+    h1.style.fontFamily = "serif"
+    h1.style.marginBottom = "7px"
+
+    h2.style.fontSize = "20px"
+    h2.style.fontFamily = "serif"
+
+    h22.style.fontSize = "20px"
+    h22.style.fontFamily = "serif"
+
+    h23.style.fontSize = "20px"
+    h23.style.fontFamily = "serif"
+
+    p1.style.fontSize = "15px"
+    p1.style.fontFamily = "serif"
+    p1.style.color = "gray"
+
+    p2.style.fontSize = "15px"
+    p2.style.fontFamily = "serif"
+    p2.style.color = "gray"
+
+    p3.style.fontSize = "15px"
+    p3.style.fontFamily = "serif"
+    p3.style.color = "gray"
+
+    p4.style.fontSize = "15px"
+    p4.style.fontFamily = "serif"
+    p4.style.color = "gray"
+
+    p5.style.fontSize = "15px"
+    p5.style.fontFamily = "serif"
+    p5.style.color = "gray"
+
+    p6.style.fontSize = "15px"
+    p6.style.fontFamily = "serif"
+    p6.style.color = "gray"
+
+    box1.style.width = "100%"
+    box1.style.border = "1px solid black"
+    box1.style.display = "flex"
+    box1.style.flexDirection = "row"
+    box1.style.justifyContent = "space-between"
+    box1.style.alignItems = "center"
+    box1.style.padding = "7px"
+    box1.style.marginBottom = "10px"
+    box1.style.borderRadius = "10px"
+
+    box2.style.width = "100%"
+    box2.style.border = "1px solid black"
+    box2.style.display = "flex"
+    box2.style.flexDirection = "row"
+    box2.style.justifyContent = "space-between"
+    box2.style.alignItems = "center"
+    box2.style.padding = "7px"
+    box2.style.marginBottom = "10px"
+    box2.style.borderRadius = "10px"
+
+    box3.style.width = "100%"
+    box3.style.border = "1px solid black"
+    box3.style.display = "flex"
+    box3.style.flexDirection = "row"
+    box3.style.justifyContent = "space-between"
+    box3.style.alignItems = "center"
+    box3.style.padding = "7px"
+    box3.style.marginBottom = "10px"
+    box3.style.borderRadius = "10px"
+</script>
+</html>
